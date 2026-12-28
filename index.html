@@ -3,6 +3,7 @@
 <html lang="en">
 
 <head>
+	
 		<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 		<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <meta charset="UTF-8">
@@ -10,6 +11,8 @@
 
     <title>Kausik Khuntia | Portfolio</title>
 		<link rel="stylesheet" href="style.css">
+		<link rel="stylesheet"
+		href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
@@ -21,20 +24,55 @@
 
 	        <a href="#home" class="logo">Kausik<span>.</span></a>
 
-	        <ul class="nav-links">
-	            <li><a href="#home">Home</a></li>
-	            <li><a href="#about">About</a></li>
-	            <li><a href="#skills">Skills</a></li>
-	            <li><a href="#projects">Projects</a></li>
-	            <li><a href="#contact">Contact</a></li>
-	        </ul>
+			
+			<ul class="nav-icons">
+
+			    <li>
+			        <a href="#home" data-tooltip="Home">
+			            <i class="fas fa-house"></i>
+			        </a>
+			    </li>
+
+			    <li>
+			        <a href="#about" data-tooltip="About">
+			            <i class="fas fa-user"></i>
+			        </a>
+			    </li>
+
+			    <li>
+			        <a href="#skills" data-tooltip="Skills">
+			            <i class="fas fa-code"></i>
+			        </a>
+			    </li>
+
+			    <li>
+			        <a href="#projects" data-tooltip="Projects">
+			            <i class="fas fa-folder-open"></i>
+			        </a>
+			    </li>
+
+			    <li>
+			        <a href="#contact" data-tooltip="Contact">
+			            <i class="fas fa-envelope"></i>
+			        </a>
+			    </li>
+
+			    <li>
+			        <a href="https://github.com/kausikkhuntia01"
+			           target="_blank"
+			           data-tooltip="GitHub">
+			            <i class="devicon-github-original"></i>
+			        </a>
+			    </li>
+
+			</ul>
 
 	    </nav>
 	</header>
 
 	<section id="home" class="hero">
 
-	    <!-- LEFT SIDE: TEXT AND BUTTONS -->
+	    <!-- TEXT AND BUTTONS -->
 	    <div class="hero-content">
 
 	        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
@@ -66,7 +104,7 @@
 	        <img src="images/profile.jpg" alt="Kausik Khuntia">
 	    </div>
       </section>
-	<!-- About Me Section -->
+	<!-- About Me  -->
      <section class="about" id="about">
           <p class="section-label">GET TO KNOW ME</p>
 
@@ -295,6 +333,25 @@
 
 			     </a>
 			 </div>
+			 
+			 <!-- GitHub Profile -->
+			 <div class="contact-item github-contact">
+
+			     <i class="devicon-github-original github-icon"></i>
+
+			     <h3>GitHub</h3>
+
+			     <a href="https://github.com/kausikkhuntia01"
+			        target="_blank"
+			        rel="noopener noreferrer"
+			        class="github-link">
+
+			         Visit My GitHub Profile ↗
+
+			     </a>
+
+			 </div>
+
 
 	    </div>
 

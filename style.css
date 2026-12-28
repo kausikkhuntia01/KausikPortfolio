@@ -1,6 +1,6 @@
 
 /* =================================
-   GLOBAL DESIGN
+    DESIGN
 ================================= */
 :root {
     --primary-color: #FFD700;
@@ -287,9 +287,7 @@ header {
     line-height: 1.9;
 }
 
-/* =================================
-   SKILLS SECTION
-================================= */
+/* SKILLS SECTION*/
 
 .skills {
     text-align: center;
@@ -333,9 +331,7 @@ header {
         0 0 25px rgba(168, 85, 247, 0.2);
 }
 
-/* =================================
-   PROJECTS SECTION
-================================= */
+/* PROJECTS SECTION */
 
 .projects {
     text-align: center;
@@ -395,9 +391,7 @@ header {
         0 0 25px rgba(0, 217, 255, 0.15);
 }
 
-/* =================================
-   CONTACT SECTION
-================================= */
+/* CONTACT SECTION */
 
 .contact {
     text-align: center;
@@ -443,9 +437,7 @@ header {
     font-size: 14px;
 }
 
-/* =================================
-   BACK TO TOP BUTTON
-================================= */
+/* BACK TO TOP BUTTON */
 
 #backToTop {
     display: none;
@@ -736,4 +728,112 @@ p {
 .location-link:hover {
     color: #00BFFF;
     transform: translateY(-3px);
+}
+
+/* ===== GITHUB CONTACT ===== */
+
+.github-contact {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.github-icon {
+    font-size: 45px;
+    color: #00BFFF;
+    display: block;
+    margin-bottom: 12px;
+    transition: 0.4s ease;
+}
+
+.github-contact h3 {
+    color: #FFFFFF;
+}
+
+.github-link {
+    color: #00BFFF;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.github-link:hover {
+    color: #FFFFFF;
+    text-shadow: 0 0 10px #00BFFF;
+}
+
+.github-contact:hover .github-icon {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 10px #00BFFF);
+}
+/* ===== NAVBAR GITHUB ICON ===== */
+
+.github-nav-link {
+    color: #00BFFF !important;
+    font-size: 27px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+}
+
+.github-nav-link:hover {
+    color: #FFFFFF !important;
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 10px #00BFFF);
+}
+
+/* ===== ICON ONLY NAVBAR ===== */
+
+.nav-icons {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-icons li {
+    position: relative;
+}
+
+.nav-icons a {
+    color: #00BFFF;
+    font-size: 23px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav-icons a:hover {
+    color: #FFFFFF;
+    transform: scale(1.2);
+}
+
+/* Tooltip below each icon */
+
+.nav-icons a::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    top: 140%;
+    left: 50%;
+    transform: translateX(-50%) translateY(-5px);
+
+    background: #00BFFF;
+    color: #071426;
+
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.3s ease;
+}
+
+.nav-icons a:hover::after,
+.nav-icons a:focus-visible::after,
+.nav-icons a:active::after {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(-50%) translateY(0);
 }
